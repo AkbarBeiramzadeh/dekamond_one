@@ -1,0 +1,42 @@
+// styles/DashboardPage.module.scss
+
+$primary-color: #0070f3;
+$background: #f0f4f8;
+$text-color: #333;
+
+.container {
+  direction: rtl;
+  max-width: 600px;
+  margin: 4rem auto;
+  padding: 2rem;
+  background-color: $background;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.title {
+  font-size: 2rem;
+  color: $primary-color;
+  margin-bottom: 1rem;
+}
+
+.greeting {
+  font-size: 1.2rem;
+  color: $text-color;
+}
+
+@media (max-width: 480px) {
+  .container {
+    margin: 2rem 1rem;
+    padding: 1.5rem;
+  }
+
+  .title {
+    font-size: 1.6rem;
+  }
+
+  .greeting {
+    font-size: 1rem;
+  }
+}

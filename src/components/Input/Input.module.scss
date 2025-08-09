@@ -1,0 +1,36 @@
+// components/Input/Input.module.scss
+
+$border-color: #ccc;
+$error-color: #e63946;
+$focus-color: #0070f3;
+
+.inputWrapper {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+
+  label {
+    font-size: 0.9rem;
+    margin-bottom: 0.4rem;
+    color: #333;
+  }
+
+  input {
+    padding: 0.6rem 0.8rem;
+    border: 1px solid $border-color;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+
+    &:focus {
+      border-color: $focus-color;
+      outline: none;
+    }
+  }
+
+  .error {
+    margin-top: 0.3rem;
+    font-size: 0.8rem;
+    color: $error-color;
+  }
+}
