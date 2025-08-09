@@ -7,7 +7,6 @@ import Input from "@/components/Input/Input";
 import Button from "@/components/Button/Button";
 import styles from "./AuthPage.module.scss";
 
-import { ZodError } from "zod";
 
 export default function AuthPage() {
     const [phone, setPhone] = useState("");
