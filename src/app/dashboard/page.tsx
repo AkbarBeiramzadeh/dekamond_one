@@ -4,9 +4,19 @@ import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import styles from "./DashboardPage.module.scss";
 
+export interface User {
+    name: {
+        first: string;
+        last: string;
+    };
+    email: string;
+    phone: string;
+}
+
+
 
 export default function DashboardPage() {
-    const [user, setUser] = useState<any>(null);
+    const [user, setUser] = useState<User|null>(null);
     const router = useRouter();
 
     useEffect(() => {
